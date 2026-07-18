@@ -1,0 +1,48 @@
+{
+  "protocol": "loopforge",
+  "protocol_version": "1.0.0",
+  "task_id": "replace-me",
+  "objective": "Replace with the objective",
+  "status": "PENDING",
+  "iteration": 0,
+  "max_iterations": 8,
+  "max_stagnant_iterations": 3,
+  "stagnant_iterations": 0,
+  "created_at": null,
+  "updated_at": null,
+  "criteria": [
+    {
+      "id": "C1",
+      "description": "Replace with a measurable criterion",
+      "type": "deterministic",
+      "required": true,
+      "passed": false,
+      "verification": {
+        "method": "command",
+        "command": null,
+        "expected": null
+      },
+      "evidence": null
+    }
+  ],
+  "attempts": [],
+  "completed_actions": [],
+  "failed_hypotheses": [],
+  "next_action": null,
+  "human_gate": {
+    "required": false,
+    "reason": null,
+    "proposed_action": null,
+    "approved": false,
+    "approved_at": null
+  },
+  "budget": {
+    "time_limit_minutes": null,
+    "estimated_cost_limit": null,
+    "estimated_cost_used": 0
+  },
+  "termination": {
+    "reason": null,
+    "remaining_risks": []
+  }
+}
